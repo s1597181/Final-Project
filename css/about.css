@@ -16,7 +16,7 @@ p {
 
 .about-section {
   background-color: #5a532e;
-  color: #f1be59;
+  color: #f1edc9;
   text-align: center;
   padding: 48px 20px;
 }
@@ -28,6 +28,10 @@ p {
 }
 
 .cards,
+.card{
+  color:#5a532e;
+}
+
 .contact-section {
   background: #5a532e;
   padding: 24px;
