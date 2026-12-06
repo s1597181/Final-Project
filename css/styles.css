@@ -1,0 +1,16 @@
+.site-footer{
+    background: #8a1d58;
+    color: whitesmoke;
+}
+
+.site-footer .foot{
+    display: grid;
+    grid-template: auto / 1fr 1fr;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 34px 24px;
+}
+
+.site-footer .right{
+    text-align: right;
+}
