@@ -105,6 +105,10 @@ textarea:focus {
     color: #f1edc9;
 }
 
+.site-footer text{
+  color: #f1edc9;
+}
+
 .site-footer .foot{
     display: grid;
     grid-template: auto / 1fr 1fr;
