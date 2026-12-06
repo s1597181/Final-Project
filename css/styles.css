@@ -39,3 +39,8 @@
 .site-footer .right{
     text-align: right;
 }
+
+.site-footer .img{
+    height: 50%;
+    width: 50%;
+}
