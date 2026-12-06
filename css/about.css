@@ -10,8 +10,17 @@ body {
   background-color: #f1edc9;
 }
 
-p {
-  color:#5a532e;
+h1, h2, h3 {
+    font-family: "blackest", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+p{
+    font-family: "montserrat-alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #5a532e;
 }
 
 .about-section {
@@ -76,6 +85,28 @@ textarea:focus {
 
 .submit-btn:hover {
   background-color: #f1edc9;
+}
+
+.site-footer{
+    background: #5a532e;
+    color: #f1edc9;
+}
+
+.site-footer .foot{
+    display: grid;
+    grid-template: auto / 1fr 1fr;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 34px 24px;
+}
+
+.site-footer .right{
+    text-align: right;
+}
+
+.button img{
+    height: 30%;
+    width: 30%;
 }
 
 @media (max-width: 650px) {
