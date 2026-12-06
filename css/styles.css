@@ -1,3 +1,28 @@
+.site-nav{
+    background: #5a532e;
+}
+
+.site-nav ul{
+    list-style: none;
+    display: grid;
+    grid-template: auto / auto auto auto auto auto;
+    gap: 34px;
+    width: max-content;
+    margin: 0 auto;
+    padding: 16px 24px;
+}
+
+.button{
+    display: inline-block;
+    margin-top: 12px;
+    background:#5a532e;
+    color: #f1edc9;
+    text-decoration: none;
+    padding: 13px 22px;
+    font-size: 15px;
+    text-transform: uppercase;
+}
+
 .site-footer{
     background: #5a532e;
     color: #f1edc9;
