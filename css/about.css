@@ -3,10 +3,23 @@
 }
 
 body {
-  margin: 0;
+  margin: auto;
   line-height: 1.5;
   color: #f1be59;
   background-color: #f1edc9;
+}
+
+h1, h2, h3 {
+    font-family: "blackest", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+p{
+    font-family: "montserrat-alternates", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #5a532e;
 }
 
 .site-nav{
@@ -21,19 +34,6 @@ body {
     width: max-content;
     margin: 0 auto;
     padding: 16px 24px;
-}
-
-h1, h2, h3 {
-    font-family: "blackest", sans-serif;
-    font-weight: 500;
-    font-style: normal;
-}
-
-p{
-    font-family: "montserrat-alternates", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    color: #5a532e;
 }
 
 .about-section {
