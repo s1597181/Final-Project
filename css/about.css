@@ -7,12 +7,12 @@ body {
   font-family: Arial, Helvetica, sans-serif;
   line-height: 1.5;
   color: #222;
-  background-color: #f7f8fa;
+  background-color: #f1edc9;
 }
 
 .about-section {
   background-color: #2c3545;
-  color: #fff;
+  color: #f1be59;
   text-align: center;
   padding: 48px 20px;
 }
@@ -23,9 +23,9 @@ body {
   padding: 0 20px;
 }
 
-.cards
+.cards,
 .contact-section {
-  background: #fff;
+  background: #f1edc9;
   padding: 24px;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
