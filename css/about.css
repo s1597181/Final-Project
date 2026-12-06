@@ -102,11 +102,7 @@ textarea:focus {
 
 .site-footer{
     background: #5a532e;
-    color: #f1edc9;
-}
-
-.site-footer text{
-  color: #f1edc9;
+    font: #f1edc9;
 }
 
 .site-footer .foot{
