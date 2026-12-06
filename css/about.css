@@ -123,8 +123,3 @@ textarea:focus {
     width: 30%;
 }
 
-@media (max-width: 650px) {
-  .team-grid {
-    grid-template-columns: 1fr;
-  }
-}
