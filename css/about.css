@@ -10,6 +10,20 @@ body {
   background-color: #f1edc9;
 }
 
+.site-nav{
+    background: #5a532e;
+}
+
+.site-nav ul{
+    list-style: none;
+    display: grid;
+    grid-template: auto / auto auto auto auto auto;
+    gap: 34px;
+    width: max-content;
+    margin: 0 auto;
+    padding: 16px 24px;
+}
+
 h1, h2, h3 {
     font-family: "blackest", sans-serif;
     font-weight: 500;
