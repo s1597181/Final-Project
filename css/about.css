@@ -37,7 +37,7 @@ p{
 }
 
 .about-section {
-  background-color: #bf76a0;
+  background-color: #f1be59;
   color: #f1edc9;
   text-align: center;
   padding: 48px 20px;
@@ -136,3 +136,7 @@ textarea:focus {
     width: 50%;
 }
 
+.stripes{
+    height: 95px;
+    width: max-content;
+}
