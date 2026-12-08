@@ -84,3 +84,14 @@ p{
     height: 95px;
     width: max-content;
 }
+
+.container{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.bookstore{
+    width: 200px;
+    height: auto;
+}
