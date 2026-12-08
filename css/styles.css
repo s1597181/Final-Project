@@ -108,7 +108,6 @@ p{
 .logo-section {
   background-color: #f1edc9;
   color: #f1edc9;
-  text-align: center;
   padding: 48px 20px;
-  align-content: center;
+  align-content: center; 
 }
