@@ -72,6 +72,7 @@ p{
 
 .ticket-card {
   max-width: 500px;
+  margin: auto;
   margin-top: 24px;
   margin-bottom: 24px;
   background: #f1be59;
