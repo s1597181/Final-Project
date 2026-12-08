@@ -78,6 +78,7 @@ p{
     width: auto;
     margin-top: 24px;
     margin-bottom: 24px;
+    align-content: center;
 }
 
 .stripes{
@@ -94,5 +95,5 @@ p{
 
 .bookstore{
     width: auto;
-    height: 500px;
+    height: 700px;
 }
