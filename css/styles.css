@@ -89,11 +89,11 @@ p{
 .container {
   display: grid;
   grid-template-columns: 1fr 2fr;
-  gap: 20px;
+  gap: 24px;
   align-items: center;
 }
 
 .bookstore{
     width: auto;
-    height: 700px;
+    height: 600px;
 }
