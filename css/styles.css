@@ -97,3 +97,10 @@ p{
     width: auto;
     height: 600px;
 }
+
+.Welcome {
+  background-color: #f1be59;
+  color: #5a532e;
+  text-align: center;
+  padding: 48px 20px;
+}
