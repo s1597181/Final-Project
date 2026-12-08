@@ -32,6 +32,7 @@ p{
     gap: 34px;
     width: max-content;
     margin-bottom: 24px;
+    margin: auto;
     padding: 16px 24px;
 }
 
@@ -59,6 +60,7 @@ p{
     grid-template: auto / 1fr 1fr;
     max-width: 1120px;
     margin-top: 24px;
+    margin:auto;
     padding: 34px 24px;
 }
 
