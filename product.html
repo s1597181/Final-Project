@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/product.css"/>
@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="https://use.typekit.net/trf1mkq.css">
 </head>
 <body>
-    <nav class="site-nav">
+<nav class="site-nav">
             <ul>
                 <liv><a class="button" href="index.html">Quillmere & Co.</a></liv>
                 <liv><a class="button" href="product.html">Tickets</a></liv>
@@ -17,6 +17,83 @@
                 <liv><a class="button" href="mailto:QuillmereCo.@example.com">Contact</a></liv>
             </ul>
         </nav>
+<div class="ticket-card">
+  <div class="event-header">
+    <h1>Private Book Reading</h1>
+    <div class="event-meta">📅 Saturday, Feb 13 • 3:00 PM • 📍 Quillmere & Co. Bookstore</div>
+  </div>
+
+  <div class="tier" data-price="45" data-name="General Admission">
+    <div class="tier-info">
+      <h3>General Admission</h3>
+      <p>Standard entry</p>
+      <span class="price">$45.00</span>
+    </div>
+    <div class="controls">
+      <button onclick="updateQty(this, -1)">-</button>
+      <span class="qty">0</span>
+      <button onclick="updateQty(this, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="tier" data-price="120" data-name="VIP Pass">
+    <div class="tier-info">
+      <h3>VIP Pass</h3>
+      <p>Skip-the-line, and get a chance to visit with Stephen Hill personally</p>
+      <span class="price">$80.00</span>
+    </div>
+    <div class="controls">
+      <button onclick="updateQty(this, -1)">-</button>
+      <span class="qty">0</span>
+      <button onclick="updateQty(this, 1)">+</button>
+    </div>
+  </div>
+
+  <div class="summary">
+    <span>Total:</span>
+    <span id="total-price">$0.00</span>
+  </div>
+
+  <button id="checkout-btn" class="checkout-btn" disabled onclick="checkout()">Select Tickets</button>
+</div>
+
+<script>
+  function updateQty(btn, change) {
+    const qtySpan = btn.parentElement.querySelector('.qty');
+    let currentQty = parseInt(qtySpan.innerText);
+    let newQty = Math.max(0, Math.min(10, currentQty + change));
+    qtySpan.innerText = newQty;
+    calculateTotal();
+  }
+
+  function calculateTotal() {
+    let total = 0;
+    let totalTickets = 0;
+    document.querySelectorAll('.tier').forEach(tier => {
+      const price = parseFloat(tier.dataset.price);
+      const qty = parseInt(tier.querySelector('.qty').innerText);
+      total += price * qty;
+      totalTickets += qty;
+    });
+
+    document.getElementById('total-price').innerText = `$${total.toFixed(2)}`;
+    const checkoutBtn = document.getElementById('checkout-btn');
+    checkoutBtn.disabled = totalTickets === 0;
+    checkoutBtn.innerText = totalTickets > 0 ? `Buy ${totalTickets} Ticket(s)` : 'Select Tickets';
+  }
+
+  function checkout() {
+    const cart = [];
+    document.querySelectorAll('.tier').forEach(tier => {
+      const qty = parseInt(tier.querySelector('.qty').innerText);
+      if (qty > 0) {
+        cart.push({ name: tier.dataset.name, price: tier.dataset.price, quantity: qty });
+      }
+    });
+    
+    alert('Proceeding to payment with:\n' + JSON.stringify(cart, null, 2));
+  }
+</script>
 </body>
 <footer class="site-footer">
             <div class="foot">
@@ -24,5 +101,4 @@
                 <p class="right"><a class="button" href="#top"><img src="images/Arrow-weddesign.png" alt="up arrow"></a></p>
             </div>
         </footer>
-
 </html>

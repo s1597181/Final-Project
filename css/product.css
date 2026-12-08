@@ -5,6 +5,7 @@
 body{
     margin: auto;
     line-height: 1.5;
+    padding: 2rem;
     background: #f1edc9;
 }
 
@@ -68,4 +69,110 @@ p{
 .button img{
     height: 30%;
     width: 30%;
+}
+
+.ticket-card {
+  max-width: 500px;
+  margin: auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.event-header {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.event-header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.5rem;
+}
+
+.event-meta {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.tier {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.tier-info h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+}
+
+.tier-info p {
+  margin: 0;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.price {
+  font-weight: bold;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.controls button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.controls button:hover {
+  background: #f8fafc;
+}
+
+.controls span {
+  min-width: 24px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.summary {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.checkout-btn {
+  width: 100%;
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.checkout-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.checkout-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
 }
