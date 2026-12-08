@@ -86,12 +86,12 @@ p{
 }
 
 .container{
-    display: flex;
+    display: right;
     align-items: center;
     gap: 20px;
 }
 
 .bookstore{
-    width: 200px;
+    width: 400px;
     height: auto;
 }
