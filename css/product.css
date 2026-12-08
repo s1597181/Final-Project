@@ -91,7 +91,7 @@ p{
 }
 
 .event-meta {
-  color: #666;
+  color: #f1edc9;
   font-size: 0.9rem;
 }
 
@@ -110,7 +110,7 @@ p{
 
 .tier-info p {
   margin: 0;
-  color: #666;
+  color: #f1edc9;
   font-size: 0.85rem;
 }
 
@@ -158,8 +158,8 @@ p{
   width: 100%;
   margin-top: 1rem;
   padding: 1rem;
-  background: #2563eb;
-  color: #fff;
+  background: #5a532e;
+  color: #f1edc9;
   border: none;
   border-radius: 8px;
   font-size: 1rem;
@@ -168,10 +168,10 @@ p{
 }
 
 .checkout-btn:hover:not(:disabled) {
-  background: #1d4ed8;
+  background: #5a532e;
 }
 
 .checkout-btn:disabled {
-  background: #94a3b8;
+  background: #f1be59;
   cursor: not-allowed;
 }
