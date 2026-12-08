@@ -3,6 +3,10 @@
   box-sizing: border-box;
 }
 
+body{
+    background:#f1edc9;
+}
+
 h1, h2, h3 {
     font-family: "blackest", sans-serif;
     font-weight: 500;
