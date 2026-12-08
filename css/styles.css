@@ -86,7 +86,7 @@ p{
 }
 
 .container{
-    display: right;
+    display: left;
     align-items: center;
     gap: 20px;
 }
@@ -94,4 +94,5 @@ p{
 .bookstore{
     width: 400px;
     height: auto;
+    display: right;
 }
