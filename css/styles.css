@@ -81,6 +81,6 @@ p{
 }
 
 .stripes{
-    height: 50px;
-    width: auto;
+    height: 70px;
+    width: max-content;
 }
