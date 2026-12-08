@@ -6,8 +6,9 @@ body {
   margin: auto;
   line-height: 1.5;
   color: #f1be59;
+  padding: 20px;
   background-color: #f1edc9;
-}
+} 
 
 h1, h2, h3 {
     font-family: "blackest", sans-serif;
