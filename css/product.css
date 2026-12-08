@@ -168,7 +168,7 @@ p{
 }
 
 .checkout-btn:hover:not(:disabled) {
-  background: #f1edc9;
+  background: #bf76a0;
 }
 
 .checkout-btn:disabled {
