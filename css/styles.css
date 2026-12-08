@@ -92,7 +92,7 @@ p{
 }
 
 .bookstore{
-    width: 400px;
-    height: auto;
+    width: auto;
+    height: 500px;
     display: flex;
 }
